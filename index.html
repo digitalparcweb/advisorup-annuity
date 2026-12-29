@@ -561,6 +561,49 @@ p,li,dd,small{text-wrap:pretty}.tx>span,.hero-t .lead,.try-h .lead{text-wrap:bal
 .js #advisorup figure .fl1{opacity:0}.js #advisorup figure.go .fl1.l{animation:outin 1.1s .3s var(--ease) forwards}.js #advisorup figure.go .fl1.r{animation:within 1.1s 1.5s var(--ease) forwards}@keyframes outin{from{opacity:0;transform:translateX(44px)}to{opacity:1;transform:none}}@keyframes within{from{opacity:0;transform:translateY(-34px)}to{opacity:1;transform:none}}
 #call-form .btn i svg{animation:nudge 5s 2s infinite var(--ease)}#call-form .btn:hover i svg{animation:none}@keyframes nudge{0%,80%,100%{transform:none}90%{transform:translate(3px,-3px)}}
 @media(prefers-reduced-motion:reduce){.js .ro2 .ro-x li svg{clip-path:none}.js #advisorup figure .fl1,.js .sc-c:not(.in) li{opacity:1}}
+
+/* every screen: thumbs, small phones, tablets, short and very wide windows */
+@media(max-width:980px),(pointer:coarse){
+.txt{display:inline-flex;align-items:center;min-height:44px}footer .wrap a:not(.logo){display:inline-flex;align-items:center;min-height:44px}
+.yr-x input{height:44px;margin:-8px 0}.w-b input[type=range]{height:44px}
+.dm .b,.dm .tds .b,.dm .cd .b,.dm .ll,.dm .lk,.dm .tbs button,.dm-r button,.dm-r button.gp,.dm-r .edm,.dm select{min-height:44px}.dm .ib,.dm .fd{height:44px}.dm .ib{width:44px}.dm .fd input{height:42px}
+.dm .fd input,.dm input[type=text],.dm input[type=number],.dm input[type=email],.dm select,.dm textarea,form.f input,form.f select,form.f textarea{font-size:16px}
+.dm input[type=range]{height:44px}.dm .tg label.sl{grid-template-columns:1fr minmax(130px,46%);min-height:44px}
+}
+@media(max-width:980px){
+.dm{height:clamp(500px,76svh,780px)}.dm .res .hh{max-height:270px}
+.apx article{grid-template-columns:1fr auto auto}.apx article>.a1{grid-column:1;grid-row:1}.apx article>.sv{grid-column:2;grid-row:1}.apx article>.sv+*{grid-column:3;grid-row:1}.apx article>ol{grid-column:1/-1;grid-row:2}
+.dm .tl h4{padding:14px}
+}
+@media(max-width:980px) and (max-height:520px){.dm{height:max(320px,90svh)}.dm-t{padding-top:5px;padding-bottom:5px}.dm-r{padding:4px 8px}.hero{padding-top:92px}}
+@media(max-width:620px){
+.apx article{grid-template-columns:1fr auto}.apx article>.sv+*{grid-column:1/-1;grid-row:3;justify-self:stretch}
+.dm .tl h4{display:none}.dm .tt{flex-wrap:wrap}.dm .tt>div{flex:1 1 calc(100% - 60px)}.dm .tt .b{flex:1}.dm .tl button{width:min(250px,78vw)}
+.dm .an,.dm .lc,.dm .ax{font-size:12px}.dm .ib>i{font-size:12px}
+.dm .tg label.sl{grid-template-columns:1fr;gap:0;padding-left:46px}
+.ro2 .cy-p{gap:46px}
+.cert>span{padding-top:0;margin-top:26px}
+}
+@media(max-width:400px){.cert{min-height:204px}.cert>span{margin-top:12px}.dm .tg-h{flex-wrap:nowrap;font-size:14px}.dm .tg-h>span:nth-child(2){min-width:0}.tgr>span{font-size:12.5px;gap:6px}}
+@media(max-width:340px){.tgr>span{padding-left:9px;padding-right:9px}.tgr>span em{letter-spacing:-.02em}}
+@media(min-width:621px) and (max-width:1100px){.dm .bd{grid-template-columns:repeat(5,214px)}}
+@media(min-width:981px) and (max-height:740px){.dm{height:max(600px,calc(100svh - 96px))}}
+@media(min-width:1800px){.wrap{width:min(1440px,84vw)}.wrap.wide,.top .wrap{width:min(1640px,88vw)}h2{font-size:66px}.cv-x h2{font-size:58px}.lead{font-size:22px}.dm{height:clamp(760px,calc(100svh - 190px),940px)}}
+@media(min-width:2300px){.wrap{width:1640px}.wrap.wide,.top .wrap{width:1840px}h2{font-size:74px}.cv-x h2{font-size:66px}.lead{font-size:24px}}
+@media(max-width:980px),(pointer:coarse){.dm .pls button,.dm .qk button{min-height:42px}.dm .pls button{padding-left:15px;padding-right:15px}.dm .ct button{min-height:44px;margin:-10px 0 -6px}.dm .ckb,.dm .avb{position:relative}.dm .ckb::before,.dm .avb::before{content:"";position:absolute;inset:-9px}.dm .avb::before{inset:-6px}}
+@media(max-width:400px){.dm .tg-h{gap:8px}.dm .tg-h em{font-size:13px}}
+@media(max-width:620px){.dm .map button,.dm .lb,.dm .cols small{font-size:11.5px}}
+@media(max-width:980px) and (max-height:520px){.hero{padding-top:110px}}
+@media(max-width:980px),(pointer:coarse){.dm .a1 .lk{margin:-9px 0}}
+/* phones: the call button stays within reach of the thumb, on a slim bar that matches the header */
+.cta-m{display:none}
+@media(max-width:560px){.cta-m{display:block;position:fixed;z-index:30;left:0;right:0;bottom:0;background:var(--navy);border-top:1px solid rgba(255,255,255,.14);padding:8px 14px calc(8px + env(safe-area-inset-bottom,0px));visibility:hidden;transform:translateY(100%);transition:transform .4s var(--ease),visibility 0s .4s}.cta-m.on{visibility:visible;transform:none;transition:transform .4s var(--ease)}.cta-m .btn{display:flex;justify-content:space-between;padding:5px 6px 5px 22px;font-size:16px;min-height:46px}.cta-m .btn i{width:36px;height:36px}.cta-m .btn:hover{transform:none;box-shadow:none}}
+@media print{.cta-m{display:none!important}}
+@media(prefers-reduced-motion:reduce){.cta-m{transition:none!important}}
+.pt-l{align-items:flex-start}
+@media(min-width:561px) and (max-width:980px){.pt-l button span{font-size:14.5px}}
+@media(min-width:981px) and (max-width:1400px){.qts small{font-size:12px;letter-spacing:-.02em}}
+@media(max-width:560px){.apv{max-width:none}}.w-f li b{flex:none}
 .call{padding:clamp(80px,9vw,128px) 0;background-color:var(--navy)}.call h2{font-size:clamp(36px,4.2vw,56px);margin-bottom:24px}.f h3{font-size:32px;grid-column:1/-1}
 </style>
 <script>document.documentElement.className="js"</script>
@@ -1301,7 +1344,7 @@ window.AUD = (function () {
   /* tracker */
   P.board = function () {
     const base = scored(scope()), op = base.filter(x => x.h.stage < 4), all = base.filter(x => (S.tier === 'All' || x.s.tier === S.tier) && (S.trg === 'All' || x.s.list.some(y => y.k === S.trg)) && (S.act === 'All' || x.h.moved > 14 && x.h.stage < 4)), val = x => x.h.stage === 4 ? x.h.placed || 0 : x.s.amt, off = S.role === 'office', opn = all.filter(x => x.h.stage < 4);
-    const h = head('Annuity tracker', { agent: 'Clients worth a conversation, with the reasons behind each one. Drag a card to its next stage.', agency: 'Your agents\u2019 opportunities, so you can see what is being worked and what is not.', office: 'Network-wide opportunities. Client names stay with the agency.' }[S.role], (D.hist() && !off ? btn('Undo', 'undo') : '') + btn('Trigger scan', 'go', 'scan'))
+    const h = head('Annuity tracker', { agent: 'Clients worth a conversation, with the reasons behind each one. Drag a card forward or press Advance.', agency: 'Your agents\u2019 opportunities, so you can see what is being worked and what is not.', office: 'Network-wide opportunities. Client names stay with the agency.' }[S.role], (D.hist() && !off ? btn('Undo', 'undo') : '') + btn('Trigger scan', 'go', 'scan'))
       + ks([['Open opportunities', op.length, 'n', 'Not yet in force'], ['Potential assets', sum(op, x => x.s.amt), 'm', 'Across open opportunities'], ['Quote or later', op.filter(x => x.h.stage > 0).length, 'n', 'Further along'], ['In force', base.length - op.length, 'n', 'Became policies']])
       + `<div class="bar">${tabs('view', [['board', 'Board'], ['list', 'List']], S.view)}<div class="sels">${sel('Tier', 'tier', ['All', 'Hot', 'Warm', 'Watch'])}${sel('Trigger', 'trg', sgs())}${sel('Activity', 'act', [['All', 'All'], ['quiet', 'Quiet two weeks']])}</div></div><p class="sm0">Assets in play <b>${M(sum(opn, x => x.s.amt))}</b><span>${plural(opn.length, 'opportunity', 'opportunities')}</span><span>Average size <b>${M(opn.length ? sum(opn, x => x.s.amt) / opn.length : 0)}</b></span></p>`;
     if (S.view === 'list') return h + table(['Household', ...agentCol(S.role), ['Why now', 'hm'], 'Stage', ['Score', 'n'], ['Value', 'n']], all.slice(0, 40).map(x => [who(x.h), ...agentOf(x.h), esc(x.s.list[0].chip), steps5(STAGE, x.h.stage), tier(x.s), M(val(x))]));
@@ -1471,6 +1514,17 @@ window.AUD = (function () {
   function menu(o) { nav.classList.toggle('open', o); burger.setAttribute('aria-expanded', o); }
   burger.onclick = function () { menu(!nav.classList.contains('open')); };
   nav.onclick = function (e) { if (e.target.closest('a')) menu(false); };
+  /* phones: the call button stays at the bottom once the demo has scrolled past, and steps aside at the form */
+  var goal = $('#discovery-call'), dmo = $('#demo'), hb = $('.hero .btn');
+  if (goal && dmo && hb) {
+    var bar = document.createElement('div'), go = hb.cloneNode(true); bar.className = 'cta-m'; go.href = '#discovery-call'; bar.appendChild(go); document.body.appendChild(bar);
+    var tick = 0, barAt = function () {
+      tick = 0;
+      bar.classList.toggle('on', dmo.getBoundingClientRect().bottom < innerHeight * .3 && goal.getBoundingClientRect().top > innerHeight * .8 && !nav.classList.contains('open'));
+    };
+    var ask4 = function () { if (!tick) tick = requestAnimationFrame(barAt); };
+    addEventListener('scroll', ask4, { passive: true }); addEventListener('resize', ask4); burger.addEventListener('click', ask4); barAt();
+  }
   addEventListener('keydown', function (e) { if (e.key === 'Escape') menu(false); });
 
   var calm = matchMedia('(prefers-reduced-motion:reduce)').matches, all = function (q, r) { return [].slice.call((r || document).querySelectorAll(q)); };
